@@ -1,0 +1,30 @@
+{
+  "name": "uniservice-pruebas",
+  "private": true,
+  "description": "Pruebas automatizadas de UniService: Jest (unitarias), Cypress (integración E2E) y Selenium (aceptación).",
+  "scripts": {
+    "test": "jest --runInBand",
+    "test:servicios": "jest --runInBand jest/servicios.test.js",
+    "test:solicitudes": "jest --runInBand jest/solicitudes.test.js",
+    "test:chat": "jest --runInBand jest/chat.test.js",
+    "test:helpers": "jest jest/helpers.test.js",
+    "cypress:open": "cypress open",
+    "cypress:run": "cypress run",
+    "selenium:ca001": "node selenium/ca001_publicar.js",
+    "selenium:ca002": "node selenium/ca002_aprobar.js",
+    "selenium:ca003": "node selenium/ca003_buscar.js",
+    "selenium:ca004": "node selenium/ca004_ca005_solicitar.js",
+    "selenium:ca006": "node selenium/ca006_ca008_responder.js",
+    "selenium:ca007": "node selenium/ca007_chat.js",
+    "selenium": "node selenium/ca001_publicar.js && node selenium/ca002_aprobar.js && node selenium/ca003_buscar.js && node selenium/ca004_ca005_solicitar.js && node selenium/ca006_ca008_responder.js && node selenium/ca007_chat.js"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.25.2",
+    "@babel/preset-env": "^7.25.4",
+    "babel-jest": "^29.7.0",
+    "cypress": "^16.3.0",
+    "dotenv": "^16.4.5",
+    "jest": "^29.7.0",
+    "selenium-webdriver": "^4.25.0"
+  }
+}

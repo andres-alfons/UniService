@@ -1,0 +1,6 @@
+projectKey=uniservice-api
+serverUrl=http://localhost:9000
+serverVersion=26.10.0.133078
+dashboardUrl=http://localhost:9000/dashboard?id=uniservice-api
+ceTaskId=34c3f5b7-f12a-4c67-8f21-0de411a9e6b2
+ceTaskUrl=http://localhost:9000/api/ce/task?id=34c3f5b7-f12a-4c67-8f21-0de411a9e6b2

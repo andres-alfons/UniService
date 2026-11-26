@@ -335,7 +335,9 @@ builder.Services.AddSwaggerGen(options =>
 
         // Si tiene [AllowAnonymous], se muestra en Swagger. Si no lo tiene (es privado), se oculta.
         // Excepción: el panel admin se muestra para poder probarlo con "Authorize" (Swagger sólo corre en Development).
-        return hasAllowAnonymous || apiDesc.RelativePath?.StartsWith("api/admin", StringComparison.OrdinalIgnoreCase) == true;
+        // Pruebas de hilo (H-01 a H-04): también se muestran servicios, solicitudes, chat y calificaciones para probarlos con "Authorize".
+        string[] visibles = ["api/admin", "api/servicios", "api/solicitudes", "api/chat", "api/calificaciones"];
+        return hasAllowAnonymous || visibles.Any(p => apiDesc.RelativePath?.StartsWith(p, StringComparison.OrdinalIgnoreCase) == true);
     });
 });
 

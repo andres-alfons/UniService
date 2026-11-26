@@ -22,8 +22,8 @@ public class GuardarServicioDTO
     [Required, StringLength(150, MinimumLength = 5, ErrorMessage = "Indica un correo o teléfono de contacto")]
     public string contacto { get; set; } = "";
     [StringLength(300)] public string? direccion { get; set; }
-    [Range(-90, 90, ErrorMessage = "Latitud inválida")] public decimal? ubicacion_lat { get; set; }
-    [Range(-180, 180, ErrorMessage = "Longitud inválida")] public decimal? ubicacion_lng { get; set; }
+    [Range(typeof(decimal), "-90", "90", ErrorMessage = "Latitud inválida")] public decimal? ubicacion_lat { get; set; }
+    [Range(typeof(decimal), "-180", "180", ErrorMessage = "Longitud inválida")] public decimal? ubicacion_lng { get; set; }
 }
 
 public class PausarServicioDTO

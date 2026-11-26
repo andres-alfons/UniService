@@ -1,0 +1,401 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1792711488964,4155,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,false,"The operation lasted too long: It took 4,155 milliseconds, but should not have lasted longer than 3,000 milliseconds.",6170,211,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,4145,0,1183
+1792711491779,2087,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,2085,0,216
+1792711494331,412,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,3,3,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,410,0,0
+1792711494968,414,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,3,3,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,414,0,0
+1792711495375,619,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,3,3,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,617,0,196
+1792711496002,403,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,3,3,https://uniservice-bepk.onrender.com/api/servicios/categorias,403,0,0
+1792711496686,411,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,3,3,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,410,0,0
+1792711496788,410,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,3,3,https://uniservice-bepk.onrender.com/api/servicios/categorias,409,0,0
+1792711497816,596,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,594,0,172
+1792711497548,936,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,4,4,https://uniservice-bepk.onrender.com/api/servicios/85,936,0,0
+1792711498352,403,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,4,4,https://uniservice-bepk.onrender.com/api/servicios/categorias,402,0,0
+1792711498378,922,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,4,4,https://uniservice-bepk.onrender.com/api/servicios/85,922,0,0
+1792711499099,415,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,414,0,0
+1792711499605,439,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,438,0,0
+1792711499805,462,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,5,5,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,461,0,0
+1792711500036,433,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,5,5,https://uniservice-bepk.onrender.com/api/servicios/categorias,433,0,0
+1792711500029,953,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,5,5,https://uniservice-bepk.onrender.com/api/servicios/85,952,0,0
+1792711500853,411,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,5,5,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,411,0,0
+1792711501531,412,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,5,5,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,411,0,0
+1792711501960,400,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,5,5,https://uniservice-bepk.onrender.com/api/servicios/categorias,400,0,0
+1792711501530,923,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,5,5,https://uniservice-bepk.onrender.com/api/servicios/85,923,0,0
+1792711502720,388,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,5,5,https://uniservice-bepk.onrender.com/api/servicios/categorias,388,0,0
+1792711501436,1681,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,5,5,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,1679,0,184
+1792711502109,1477,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,1475,0,0
+1792711503249,413,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,412,0,0
+1792711503154,1257,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,1256,0,0
+1792711503940,481,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,481,0,0
+1792711504095,471,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,471,0,0
+1792711504144,635,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,634,0,198
+1792711504168,959,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,958,0,0
+1792711504999,413,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,413,0,0
+1792711505347,411,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,411,0,0
+1792711505550,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711505663,406,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,406,0,0
+1792711505874,400,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,399,0,0
+1792711505975,423,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,422,0,0
+1792711506410,394,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,7,7,https://uniservice-bepk.onrender.com/api/servicios/categorias,394,0,0
+1792711506904,390,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,390,0,0
+1792711507150,416,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,7,7,https://uniservice-bepk.onrender.com/api/servicios/categorias,416,0,0
+1792711507095,600,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,600,0,179
+1792711506775,932,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,932,0,0
+1792711507330,731,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,731,0,0
+1792711507483,950,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,950,0,0
+1792711508298,411,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,410,0,0
+1792711508504,411,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,7,7,https://uniservice-bepk.onrender.com/api/servicios/categorias,411,0,0
+1792711508291,924,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,924,0,0
+1792711508346,947,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,947,0,0
+1792711508954,404,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,403,0,0
+1792711508686,721,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,8,8,https://uniservice-bepk.onrender.com/api/servicios/categorias,721,0,0
+1792711509085,391,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,391,0,0
+1792711510013,399,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,8,8,https://uniservice-bepk.onrender.com/api/servicios/categorias,399,0,0
+1792711510103,408,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,408,0,0
+1792711510163,412,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,411,0,0
+1792711510426,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711510803,388,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,388,0,0
+1792711510658,583,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,582,0,179
+1792711510330,938,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,938,0,0
+1792711510347,921,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,921,0,0
+1792711511196,400,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,400,0,0
+1792711511007,941,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,940,0,0
+1792711511556,412,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,8,8,https://uniservice-bepk.onrender.com/api/servicios/categorias,411,0,0
+1792711511826,415,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,414,0,0
+1792711511877,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711512110,394,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,393,0,0
+1792711512161,397,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,397,0,0
+1792711512327,405,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,405,0,0
+1792711512431,413,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,413,0,0
+1792711512881,414,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,414,0,0
+1792711512748,584,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,583,0,165
+1792711512476,923,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,9,9,https://uniservice-bepk.onrender.com/api/servicios/85,922,0,0
+1792711513247,399,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,398,0,0
+1792711513262,396,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711513314,398,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,397,0,0
+1792711513869,404,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,403,0,0
+1792711513975,400,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,400,0,0
+1792711514244,388,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,388,0,0
+1792711513810,936,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,9,9,https://uniservice-bepk.onrender.com/api/servicios/85,935,0,0
+1792711513878,944,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,9,9,https://uniservice-bepk.onrender.com/api/servicios/85,944,0,0
+1792711514523,396,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711514566,413,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,9,9,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,413,0,0
+1792711514402,924,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,924,0,0
+1792711515234,404,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,404,0,0
+1792711515467,385,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,385,0,0
+1792711515545,389,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,389,0,0
+1792711515021,951,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,951,0,0
+1792711515327,739,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,739,0,0
+1792711515794,396,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711515865,393,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,393,0,0
+1792711515925,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711515725,924,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,923,0,0
+1792711516476,585,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,584,0,177
+1792711516889,384,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,382,0,0
+1792711516988,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711517179,393,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,393,0,0
+1792711517174,421,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,420,0,0
+1792711516776,933,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,933,0,0
+1792711516910,944,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,944,0,0
+1792711517264,706,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,706,0,0
+1792711517453,735,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,735,0,0
+1792711517820,420,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,419,0,0
+1792711517910,420,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,420,0,0
+1792711518025,405,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,405,0,0
+1792711518542,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711517202,1989,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,1988,0,0
+1792711518817,391,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711518968,392,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,392,0,0
+1792711519020,418,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,418,0,0
+1792711519130,405,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,405,0,0
+1792711519408,425,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,425,0,0
+1792711519451,412,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,412,0,0
+1792711518944,919,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,919,0,0
+1792711519264,920,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,920,0,0
+1792711519786,416,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,416,0,0
+1792711520041,388,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,388,0,0
+1792711520093,408,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,408,0,0
+1792711519940,981,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,981,0,0
+1792711520055,939,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,939,0,0
+1792711520194,917,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,916,0,0
+1792711520967,390,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,390,0,0
+1792711521044,390,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,389,0,0
+1792711521050,394,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711521091,395,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711521155,410,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,410,0,0
+1792711521258,413,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,413,0,0
+1792711521111,923,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,922,0,0
+1792711521822,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,395,0,0
+1792711522082,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711522095,414,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,414,0,0
+1792711522359,407,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,406,0,0
+1792711522478,396,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,396,0,0
+1792711522655,388,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,388,0,0
+1792711522895,417,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,417,0,0
+1792711522451,916,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,916,0,0
+1792711523204,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,395,0,0
+1792711522697,912,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,912,0,0
+1792711523346,407,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,407,0,0
+1792711522841,943,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,943,0,0
+1792711523407,394,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,394,0,0
+1792711523526,418,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,417,0,0
+1792711523634,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,394,0,0
+1792711524332,393,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,392,0,0
+1792711524583,414,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,413,0,0
+1792711524626,394,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,394,0,0
+1792711524797,408,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,407,0,0
+1792711524827,405,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,404,0,0
+1792711524860,416,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,415,0,0
+1792711524440,917,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,917,0,0
+1792711525092,464,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,464,0,0
+1792711524989,946,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,946,0,0
+1792711525323,943,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,943,0,0
+1792711525864,410,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,409,0,0
+1792711526144,437,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,436,0,0
+1792711526200,391,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,390,0,0
+1792711526324,461,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,461,0,0
+1792711526411,477,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,477,0,0
+1792711526254,933,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,933,0,0
+1792711526381,919,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,918,0,0
+1792711526988,392,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,392,0,0
+1792711526596,938,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,938,0,0
+1792711527146,390,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,390,0,0
+1792711527385,402,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,401,0,0
+1792711527690,388,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,387,0,0
+1792711527989,400,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,399,0,0
+1792711528076,422,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,422,0,0
+1792711528127,396,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711528225,394,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711527771,920,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,920,0,0
+1792711528324,394,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711528404,418,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,418,0,0
+1792711528812,405,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,405,0,0
+1792711528836,403,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,403,0,0
+1792711528970,418,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,418,0,0
+1792711528668,936,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,936,0,0
+1792711529222,407,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,406,0,0
+1792711529188,922,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,922,0,0
+1792711530089,392,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,392,0,0
+1792711530102,392,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,392,0,0
+1792711530115,409,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,409,0,0
+1792711530219,421,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,421,0,0
+1792711530363,396,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711529959,932,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,932,0,0
+1792711530463,934,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,934,0,0
+1792711531154,441,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,441,0,0
+1792711531197,413,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,413,0,0
+1792711531236,466,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,466,0,0
+1792711530262,1446,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,1445,0,0
+1792711530233,1481,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,1481,0,0
+1792711531396,412,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,412,0,0
+1792711531014,993,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,993,0,0
+1792711531152,960,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,959,0,0
+1792711532337,415,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,415,0,0
+1792711532161,986,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,986,0,0
+1792711532684,463,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,463,0,0
+1792711532210,937,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,937,0,0
+1792711532274,922,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,922,0,0
+1792711532926,418,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,418,0,0
+1792711532895,449,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,449,0,0
+1792711533184,411,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,411,0,0
+1792711533184,422,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,422,0,0
+1792711533216,469,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,469,0,0
+1792711534079,488,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,488,0,0
+1792711534126,445,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,444,0,0
+1792711534213,458,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,458,0,0
+1792711534336,437,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,437,0,0
+1792711534386,404,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,404,0,0
+1792711534239,947,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,947,0,0
+1792711534850,412,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,412,0,0
+1792711534883,422,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,422,0,0
+1792711535019,414,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,414,0,0
+1792711535004,429,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,429,0,0
+1792711535312,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,394,0,0
+1792711535417,417,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,417,0,0
+1792711535769,416,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,416,0,0
+1792711535864,412,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,412,0,0
+1792711535951,396,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711536064,414,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,413,0,0
+1792711535668,925,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,924,0,0
+1792711536703,411,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,411,0,0
+1792711536818,397,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,397,0,0
+1792711536851,420,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,419,0,0
+1792711536413,912,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,912,0,0
+1792711536477,915,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,915,0,0
+1792711537102,420,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,420,0,0
+1792711536902,910,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,910,0,0
+1792711537443,403,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,402,0,0
+1792711537015,928,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,928,0,0
+1792711537733,415,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,414,0,0
+1792711537717,927,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,927,0,0
+1792711538469,400,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,399,0,0
+1792711537967,931,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,930,0,0
+1792711538633,418,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,418,0,0
+1792711538204,921,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,920,0,0
+1792711538743,400,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,400,0,0
+1792711538821,412,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,412,0,0
+1792711538821,418,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,417,0,0
+1792711538469,917,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,917,0,0
+1792711539123,386,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,386,0,0
+1792711539676,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711539849,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711539992,416,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,415,0,0
+1792711540024,395,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711540070,406,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,406,0,0
+1792711540310,393,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,393,0,0
+1792711539881,931,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,931,0,0
+1792711540439,403,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,403,0,0
+1792711540471,393,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,392,0,0
+1792711540551,390,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,390,0,0
+1792711540933,393,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711540933,405,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,405,0,0
+1792711540949,417,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,417,0,0
+1792711541171,392,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,392,0,0
+1792711541252,396,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711541477,387,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,387,0,0
+1792711541749,393,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711541861,395,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711541509,914,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,914,0,0
+1792711542083,418,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,418,0,0
+1792711542400,391,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711542385,406,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,406,0,0
+1792711542721,396,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711542944,416,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,415,0,0
+1792711542449,935,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,935,0,0
+1792711542496,912,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,912,0,0
+1792711543166,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,395,0,0
+1792711542690,933,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,933,0,0
+1792711542769,957,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,957,0,0
+1792711543664,421,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,420,0,0
+1792711543374,928,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,928,0,0
+1792711543616,911,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,911,0,0
+1792711543729,918,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,918,0,0
+1792711544650,390,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,390,0,0
+1792711544668,391,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,391,0,0
+1792711544684,395,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,395,0,0
+1792711544163,921,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,921,0,0
+1792711544668,422,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,421,0,0
+1792711544909,395,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711545279,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,395,0,0
+1792711545402,415,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,415,0,0
+1792711545589,410,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,409,0,0
+1792711545635,423,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,423,0,0
+1792711545745,394,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711546217,407,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,406,0,0
+1792711546279,399,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,399,0,0
+1792711546347,396,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,395,0,0
+1792711545854,928,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,928,0,0
+1792711546470,409,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,409,0,0
+1792711546564,396,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,396,0,0
+1792711546564,401,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,400,0,0
+1792711546564,415,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,414,0,0
+1792711547249,392,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,392,0,0
+1792711547281,393,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,393,0,0
+1792711547488,388,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,387,0,0
+1792711547536,394,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,394,0,0
+1792711547711,392,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711547727,400,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,400,0,0
+1792711547791,405,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,405,0,0
+1792711547887,398,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,398,0,0
+1792711548303,395,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711548462,391,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711547983,947,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,947,0,0
+1792711548811,392,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,392,0,0
+1792711548890,414,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,414,0,0
+1792711548875,936,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,936,0,0
+1792711548922,931,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,931,0,0
+1792711548970,965,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,965,0,0
+1792711549050,914,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,913,0,0
+1792711549160,919,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,919,0,0
+1792711549352,912,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,912,0,0
+1792711549941,420,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,419,0,0
+1792711550178,391,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711549671,913,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,913,0,0
+1792711550514,421,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-2,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,420,0,0
+1792711550666,393,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-3,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,393,0,0
+1792711550385,923,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,923,0,0
+1792711550927,417,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,417,0,0
+1792711551110,404,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,403,0,0
+1792711551279,417,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,417,0,0
+1792711551343,411,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,411,0,0
+1792711551583,389,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-3,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,389,0,0
+1792711551631,400,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-2,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,400,0,0
+1792711551423,632,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-1,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,631,0,223
+1792711551668,392,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-4,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,391,0,0
+1792711551901,393,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,393,0,0
+1792711551948,398,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,398,0,0
+1792711552429,389,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,389,0,0
+1792711552062,916,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,916,0,0
+1792711552633,393,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711552783,389,GET Categorías,200,OK,Usuarios concurrentes 1-3,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,389,0,0
+1792711552798,421,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,421,0,0
+1792711552665,584,GET Categorías,200,OK,Usuarios concurrentes 1-2,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,584,0,179
+1792711552964,394,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-4,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,394,0,0
+1792711553127,394,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,394,0,0
+1792711553465,422,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-1,text,true,,1506,248,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,422,0,0
+1792711553579,394,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,10,10,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711553680,412,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,411,0,0
+1792711554011,389,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,388,0,0
+1792711554251,395,GET Categorías,200,OK,Usuarios concurrentes 1-4,text,true,,856,183,10,10,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711553805,924,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-2,text,true,,1665,175,10,10,https://uniservice-bepk.onrender.com/api/servicios/85,924,0,0
+1792711554483,391,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,391,0,0
+1792711554498,418,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,9,9,https://uniservice-bepk.onrender.com/api/servicios/categorias,418,0,0
+1792711554027,936,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-3,text,true,,1665,175,9,9,https://uniservice-bepk.onrender.com/api/servicios/85,936,0,0
+1792711554644,394,GET Categorías,200,OK,Usuarios concurrentes 1-1,text,true,,856,183,8,8,https://uniservice-bepk.onrender.com/api/servicios/categorias,394,0,0
+1792711554091,953,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,952,0,0
+1792711554705,409,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,409,0,0
+1792711555050,917,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,916,0,0
+1792711555949,395,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,8,8,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711555531,922,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-4,text,true,,1665,175,8,8,https://uniservice-bepk.onrender.com/api/servicios/85,921,0,0
+1792711555563,935,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,934,0,0
+1792711555643,931,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,931,0,0
+1792711556235,395,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,7,7,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711556537,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,7,7,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,397,0,0
+1792711556080,943,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-1,text,true,,1665,175,7,7,https://uniservice-bepk.onrender.com/api/servicios/85,943,0,0
+1792711556297,917,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,917,0,0
+1792711557243,397,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711557404,418,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,418,0,0
+1792711557469,409,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,408,0,0
+1792711557613,937,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,937,0,0
+1792711558246,400,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-5,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,400,0,0
+1792711558385,423,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,423,0,0
+1792711558832,392,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,392,0,0
+1792711559114,393,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,393,0,0
+1792711559230,413,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,413,0,0
+1792711559619,390,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,390,0,0
+1792711559630,395,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-5,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,395,0,0
+1792711559915,395,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-6,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,394,0,0
+1792711560081,389,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,389,0,0
+1792711560232,415,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,415,0,0
+1792711560945,414,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-6,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,413,0,0
+1792711561028,399,GET Categorías,200,OK,Usuarios concurrentes 1-5,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,399,0,0
+1792711560564,925,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,924,0,0
+1792711561331,986,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,986,0,0
+1792711561398,919,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,919,0,0
+1792711561999,423,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-7,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,422,0,0
+1792711561713,920,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,920,0,0
+1792711562321,407,GET Categorías,200,OK,Usuarios concurrentes 1-6,text,true,,856,183,6,6,https://uniservice-bepk.onrender.com/api/servicios/categorias,406,0,0
+1792711562980,486,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,486,0,0
+1792711563029,437,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,437,0,0
+1792711563181,418,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-8,text,true,,6170,211,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,418,0,0
+1792711563181,423,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-7,text,true,,1506,248,6,6,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,423,0,0
+1792711562652,1125,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-5,text,true,,1665,175,6,6,https://uniservice-bepk.onrender.com/api/servicios/85,1125,0,197
+1792711563428,952,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-6,text,true,,1665,175,5,5,https://uniservice-bepk.onrender.com/api/servicios/85,952,0,0
+1792711564378,410,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-8,text,true,,1506,248,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,409,0,0
+1792711564497,392,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,391,0,0
+1792711564531,420,GET Categorías,200,OK,Usuarios concurrentes 1-7,text,true,,856,183,4,4,https://uniservice-bepk.onrender.com/api/servicios/categorias,419,0,0
+1792711564612,397,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,4,4,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,396,0,0
+1792711565382,389,GET Categorías,200,OK,Usuarios concurrentes 1-8,text,true,,856,183,4,4,https://uniservice-bepk.onrender.com/api/servicios/categorias,389,0,0
+1792711565997,405,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,4,4,https://uniservice-bepk.onrender.com/api/servicios/categorias,405,0,0
+1792711566079,426,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,4,4,https://uniservice-bepk.onrender.com/api/servicios/categorias,426,0,0
+1792711565597,938,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-7,text,true,,1665,175,4,4,https://uniservice-bepk.onrender.com/api/servicios/85,937,0,0
+1792711566476,923,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-8,text,true,,1665,175,3,3,https://uniservice-bepk.onrender.com/api/servicios/85,923,0,0
+1792711567496,968,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,2,2,https://uniservice-bepk.onrender.com/api/servicios/85,967,0,0
+1792711567828,958,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,2,2,https://uniservice-bepk.onrender.com/api/servicios/85,958,0,0
+1792711569277,396,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-10,text,true,,6170,211,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,396,0,0
+1792711570204,417,GET Catálogo de servicios,200,OK,Usuarios concurrentes 1-9,text,true,,6170,211,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=recientes,416,0,0
+1792711570638,406,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-10,text,true,,1506,248,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,406,0,0
+1792711571663,397,"GET Catálogo filtrado (Tutorías, cálculo)",200,OK,Usuarios concurrentes 1-9,text,true,,1506,248,2,2,https://uniservice-bepk.onrender.com/api/servicios?pagina=1&por_pagina=12&orden=precio-menor&categoria=1&busqueda=c%C3%A1lculo,397,0,0
+1792711572532,395,GET Categorías,200,OK,Usuarios concurrentes 1-10,text,true,,856,183,2,2,https://uniservice-bepk.onrender.com/api/servicios/categorias,395,0,0
+1792711572642,397,GET Categorías,200,OK,Usuarios concurrentes 1-9,text,true,,856,183,2,2,https://uniservice-bepk.onrender.com/api/servicios/categorias,397,0,0
+1792711574257,948,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-10,text,true,,1665,175,2,2,https://uniservice-bepk.onrender.com/api/servicios/85,948,0,0
+1792711574089,1136,GET Detalle de servicio,200,OK,Usuarios concurrentes 1-9,text,true,,1665,175,1,1,https://uniservice-bepk.onrender.com/api/servicios/85,1136,0,211

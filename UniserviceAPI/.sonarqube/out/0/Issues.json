@@ -1,0 +1,1081 @@
+{
+  "$schema": "http://json.schemastore.org/sarif-1.0.0",
+  "version": "1.0.0",
+  "runs": [
+    {
+      "tool": {
+        "name": "Compilador de Microsoft (R) Visual C#",
+        "version": "4.14.0.0",
+        "fileVersion": "4.14.0-3.26064.1 (450493a9)",
+        "semanticVersion": "4.14.0",
+        "language": "es-MX"
+      },
+      "results": [
+        {
+          "ruleId": "CS8618",
+          "level": "warning",
+          "message": "El elemento propiedad \"Servicios\" que no acepta valores NULL debe contener un valor distinto de NULL al salir del constructor. Considere la posibilidad de agregar el modificador \"required'\"o declarar el propiedad como un valor que acepta valores NULL.",
+          "suppressionStates": [
+            "suppressedInSource"
+          ],
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Data/UniServiceContext.cs",
+                "region": {
+                  "startLine": 6,
+                  "startColumn": 12,
+                  "endLine": 6,
+                  "endColumn": 29
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Data/UniServiceContext.cs",
+                "region": {
+                  "startLine": 8,
+                  "startColumn": 28,
+                  "endLine": 8,
+                  "endColumn": 37
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Data/UniServiceContext.cs",
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 14,
+                  "endLine": 4,
+                  "endColumn": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'UniServiceContext' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Data/UniServiceContext.cs",
+                "region": {
+                  "startLine": 4,
+                  "startColumn": 14,
+                  "endLine": 4,
+                  "endColumn": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ChangeEmailDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'ChangeEmailDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ChangeEmailDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ChangePasswordDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'ChangePasswordDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ChangePasswordDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 31
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/LoginDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'LoginDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/LoginDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 22
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/RegisterDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'RegisterDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/RegisterDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 25
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ResetPasswordVerificadoDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'ResetPasswordVerificadoDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ResetPasswordVerificadoDTO.cs",
+                "region": {
+                  "startLine": 3,
+                  "startColumn": 14,
+                  "endLine": 3,
+                  "endColumn": 40
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/VerifyAdminMasterDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'VerifyAdminMasterDTO' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/VerifyAdminMasterDTO.cs",
+                "region": {
+                  "startLine": 1,
+                  "startColumn": 14,
+                  "endLine": 1,
+                  "endColumn": 34
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1050",
+          "level": "note",
+          "message": "Declarar tipos en espacios de nombres",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 14,
+                  "endLine": 18,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S3903",
+          "level": "warning",
+          "message": "Move 'AuthController' into a named namespace.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/AuthController.cs",
+                "region": {
+                  "startLine": 18,
+                  "startColumn": 14,
+                  "endLine": 18,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "SYSLIB1045",
+          "level": "note",
+          "message": "Use 'GeneratedRegexAttribute' para generar la implementación de expresiones regulares en tiempo de compilación.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Services/InstitutionalAccess.cs",
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 14,
+                  "endLine": 24,
+                  "endColumn": 117
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/ChatController.cs",
+                "region": {
+                  "startLine": 20,
+                  "startColumn": 45,
+                  "endLine": 20,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1869",
+          "level": "note",
+          "message": "Evite crear una nueva instancia de \"JsonSerializerOptions\" para cada operación de serialización. En su lugar, almacene en caché y reutilice instancias.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Services/EmailService.cs",
+                "region": {
+                  "startLine": 55,
+                  "startColumn": 58,
+                  "endLine": 58,
+                  "endColumn": 14
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/BolsaDTOs.cs",
+                "region": {
+                  "startLine": 22,
+                  "startColumn": 27,
+                  "endLine": 22,
+                  "endColumn": 39
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S2077",
+          "level": "warning",
+          "message": "Use a parameterized query instead of string formatting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/PerfilController.cs",
+                "region": {
+                  "startLine": 173,
+                  "startColumn": 17,
+                  "endLine": 173,
+                  "endColumn": 32
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA2016",
+          "level": "note",
+          "message": "Reenviar el parámetro \"ct\" al método \"Run\" o pasar \"CancellationToken.None\" de forma explícita para indicar que no se propagó el token intencionalmente",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/SolicitudesController.cs",
+                "region": {
+                  "startLine": 106,
+                  "startColumn": 13,
+                  "endLine": 106,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "ArgumentName": "ct",
+              "ParameterName": null,
+              "ShouldFix": "1"
+            }
+          }
+        },
+        {
+          "ruleId": "S8949",
+          "level": "warning",
+          "message": "Pass the 'ct' to this method to allow cancellation of the operation, or use 'CancellationToken.None' to opt out explicitly.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/SolicitudesController.cs",
+                "region": {
+                  "startLine": 106,
+                  "startColumn": 13,
+                  "endLine": 106,
+                  "endColumn": 21
+                }
+              }
+            }
+          ],
+          "relatedLocations": [
+            {
+              "physicalLocation": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/SolicitudesController.cs",
+                "region": {
+                  "startLine": 25,
+                  "startColumn": 85,
+                  "endLine": 25,
+                  "endColumn": 87
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "0": null
+            }
+          }
+        },
+        {
+          "ruleId": "S6964",
+          "level": "warning",
+          "message": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/DTOs/ServiciosDTOs.cs",
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 17,
+                  "endLine": 31,
+                  "endColumn": 24
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1866",
+          "level": "note",
+          "message": "Use \"string.StartsWith(char)\" en lugar de \"string.StartsWith(string)\" cuando tenga una cadena con un solo carácter.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 31,
+                  "startColumn": 64,
+                  "endLine": 31,
+                  "endColumn": 69
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1825",
+          "level": "note",
+          "message": "Evite las asignaciones de matriz de longitud cero innecesarias.  Use Array.Empty<string>() en su lugar.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 315,
+                  "startColumn": 13,
+                  "endLine": 315,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1825",
+          "level": "note",
+          "message": "Evite las asignaciones de matriz de longitud cero innecesarias.  Use Array.Empty<string>() en su lugar.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 326,
+                  "startColumn": 13,
+                  "endLine": 326,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Preferir campos \"static readonly\" frente a argumentos de matriz constantes si se llama repetidamente al método llamado y no muta la matriz pasada",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 315,
+                  "startColumn": 13,
+                  "endLine": 315,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "value"
+            }
+          }
+        },
+        {
+          "ruleId": "CA1861",
+          "level": "note",
+          "message": "Preferir campos \"static readonly\" frente a argumentos de matriz constantes si se llama repetidamente al método llamado y no muta la matriz pasada",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 326,
+                  "startColumn": 13,
+                  "endLine": 326,
+                  "endColumn": 28
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "paramName": "value"
+            }
+          }
+        },
+        {
+          "ruleId": "ASP0015",
+          "level": "note",
+          "message": "The header 'X-Content-Type-Options' can be accessed using the XContentTypeOptions property",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 406,
+                  "startColumn": 5,
+                  "endLine": 406,
+                  "endColumn": 55
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "HeaderName": "X-Content-Type-Options",
+              "ResolvedPropertyName": "XContentTypeOptions"
+            }
+          }
+        },
+        {
+          "ruleId": "ASP0015",
+          "level": "note",
+          "message": "The header 'X-Frame-Options' can be accessed using the XFrameOptions property",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 407,
+                  "startColumn": 5,
+                  "endLine": 407,
+                  "endColumn": 48
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1,
+            "customProperties": {
+              "HeaderName": "X-Frame-Options",
+              "ResolvedPropertyName": "XFrameOptions"
+            }
+          }
+        },
+        {
+          "ruleId": "S6966",
+          "level": "warning",
+          "message": "Await ReadAllLinesAsync instead.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 28,
+                  "startColumn": 26,
+                  "endLine": 28,
+                  "endColumn": 52
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6966",
+          "level": "warning",
+          "message": "Await RunAsync instead.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Program.cs",
+                "region": {
+                  "startLine": 428,
+                  "startColumn": 1,
+                  "endLine": 428,
+                  "endColumn": 10
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S5693",
+          "level": "warning",
+          "message": "Limit the content length of HTTP requests.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/ReportesController.cs",
+                "region": {
+                  "startLine": 120,
+                  "startColumn": 69,
+                  "endLine": 120,
+                  "endColumn": 128
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S5693",
+          "level": "warning",
+          "message": "Limit the content length of HTTP requests.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Controllers/ServiciosController.cs",
+                "region": {
+                  "startLine": 347,
+                  "startColumn": 6,
+                  "endLine": 347,
+                  "endColumn": 66
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        },
+        {
+          "ruleId": "S6444",
+          "level": "warning",
+          "message": "Pass a timeout to limit the execution time.",
+          "locations": [
+            {
+              "resultFile": {
+                "uri": "file:///C:/Users/andre/OneDrive/Documentos/NUEVA%20CARPETA%20DE%20PROYECTO%20-%20copia/Proyecto/UniserviceAPI/UniserviceAPI/Services/InstitutionalAccess.cs",
+                "region": {
+                  "startLine": 24,
+                  "startColumn": 14,
+                  "endLine": 24,
+                  "endColumn": 117
+                }
+              }
+            }
+          ],
+          "properties": {
+            "warningLevel": 1
+          }
+        }
+      ],
+      "rules": {
+        "ASP0015": {
+          "id": "ASP0015",
+          "shortDescription": "Suggest using IHeaderDictionary properties",
+          "defaultLevel": "note",
+          "helpUri": "https://aka.ms/aspnet/analyzers",
+          "properties": {
+            "category": "Usage",
+            "isEnabledByDefault": true
+          }
+        },
+        "CA1050": {
+          "id": "CA1050",
+          "shortDescription": "Declarar tipos en espacios de nombres",
+          "fullDescription": "Los tipos se declaran en los espacios de nombres para evitar conflictos de nombre y como forma de organizar los tipos relacionados en una jerarquía de objetos.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1050",
+          "properties": {
+            "category": "Design",
+            "isEnabledByDefault": true,
+            "tags": [
+              "PortedFromFxCop",
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1825": {
+          "id": "CA1825",
+          "shortDescription": "Evite las asignaciones de matriz de longitud cero",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1825",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1861": {
+          "id": "CA1861",
+          "shortDescription": "Evitar matrices constantes como argumentos",
+          "fullDescription": "Las matrices constantes pasadas como argumentos no se reutilizan cuando se llaman repetidamente, lo que implica que se cree una nueva matriz cada vez. Considere la posibilidad de extraerlas a campos \"static readonly\" para mejorar el rendimiento si la matriz pasada no se muta dentro del método llamado.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1861",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1866": {
+          "id": "CA1866",
+          "shortDescription": "Usar sobrecarga de caracteres",
+          "fullDescription": "La sobrecarga de caracteres es una sobrecarga con mejor rendimiento que una cadena con un solo carácter.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1866",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA1869": {
+          "id": "CA1869",
+          "shortDescription": "Almacenamiento en caché y reutilización de instancias de \"JsonSerializerOptions\"",
+          "fullDescription": "Evite crear una nueva instancia de \"JsonSerializerOptions\" para cada operación de serialización. En su lugar, almacene en caché y reutilice instancias. Las instancias \"JsonSerializerOptions\" de uso único pueden degradar considerablemente el rendimiento de la aplicación.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca1869",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CA2016": {
+          "id": "CA2016",
+          "shortDescription": "Reenviar el parámetro \"CancellationToken\" a los métodos",
+          "fullDescription": "Reenvíe el parámetro \"CancellationToken\" a los métodos para garantizar que las notificaciones de cancelación de operaciones se propagan correctamente, o bien pase \"CancellationToken.None\" explícitamente para indicar que no se propagará el token intencionalmente.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/code-analysis/quality-rules/ca2016",
+          "properties": {
+            "category": "Reliability",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Telemetry",
+              "EnabledRuleInAggressiveMode"
+            ]
+          }
+        },
+        "CS8618": {
+          "id": "CS8618",
+          "shortDescription": "Un campo que no acepta valores NULL debe contener un valor distinto de NULL al salir del constructor. Considere la posibilidad de agregar el modificador \"required\" o declararlo como un valor que acepta valores NULL.",
+          "defaultLevel": "warning",
+          "helpUri": "https://msdn.microsoft.com/query/roslyn.query?appId=roslyn&k=k(CS8618)",
+          "properties": {
+            "category": "Compiler",
+            "isEnabledByDefault": true,
+            "tags": [
+              "Compiler",
+              "Telemetry"
+            ]
+          }
+        },
+        "S2077": {
+          "id": "S2077",
+          "shortDescription": "SQL queries should not be dynamically formatted",
+          "fullDescription": "Dynamically building SQL query strings can result in broken SQL syntax and open SQL injection attacks.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Vulnerability",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S3903": {
+          "id": "S3903",
+          "shortDescription": "Types should be defined in named namespaces",
+          "fullDescription": "Types are declared in namespaces in order to prevent name collisions and as a way to organize them into the object hierarchy. Types that are defined outside any named namespace are in a global namespace that cannot be referenced in code.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Bug",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S5693": {
+          "id": "S5693",
+          "shortDescription": "HTTP request content length should be limited",
+          "fullDescription": "Enforcing a maximum HTTP request content length limits how much data the server must accept per request, which helps control resource use and reduces the risk of denial-of-service attacks.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Vulnerability",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S6444": {
+          "id": "S6444",
+          "shortDescription": "Regular expressions should be executed with a timeout",
+          "fullDescription": "Regular expressions without a timeout can be exploited to cause a Denial-of-Service attack.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Minor Vulnerability",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay",
+              "CompilationEnd"
+            ]
+          }
+        },
+        "S6964": {
+          "id": "S6964",
+          "shortDescription": "Value type property used as input in a controller action should be nullable, required or annotated with the JsonRequiredAttribute to avoid under-posting.",
+          "fullDescription": "\"Under-posting\" refers to a situation where a client sends less data than expected to the server during an HTTP request, for example when the client omits some properties from the request body that the server expects to receive.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S6966": {
+          "id": "S6966",
+          "shortDescription": "Awaitable method should be used",
+          "fullDescription": "In an async method, any blocking operations should be avoided.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Code Smell",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "S8949": {
+          "id": "S8949",
+          "shortDescription": "The overload accepting a 'CancellationToken' should be used",
+          "fullDescription": "When a CancellationToken is available but not forwarded to a method that has an overload accepting one, the cancellation request is silently ignored.",
+          "defaultLevel": "warning",
+          "properties": {
+            "category": "Major Bug",
+            "isEnabledByDefault": true,
+            "tags": [
+              "C#",
+              "MainSourceScope",
+              "TestSourceScope",
+              "SonarWay"
+            ]
+          }
+        },
+        "SYSLIB1045": {
+          "id": "SYSLIB1045",
+          "shortDescription": "Convertir en 'GeneratedRegexAttribute'.",
+          "defaultLevel": "note",
+          "helpUri": "https://learn.microsoft.com/dotnet/fundamentals/syslib-diagnostics/syslib1045",
+          "properties": {
+            "category": "Performance",
+            "isEnabledByDefault": true
+          }
+        }
+      }
+    }
+  ]
+}
